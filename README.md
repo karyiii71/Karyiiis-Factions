@@ -32,3 +32,7 @@ Deletes the faction
 
 /f leave\
 Leaves the factions you are currently in
+
+## Progress
+In case anyone from the server helps with this or wants to see how close to finishing the plugin is.\
+- Finished Faction object class.
