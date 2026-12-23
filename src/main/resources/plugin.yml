@@ -1,0 +1,6 @@
+name: Karyiiis Factions
+version: '${version}'
+
+main: karyiii71.karyiiisFactions.KaryiiisFactions
+api-version: '26.4'
+load: POSTWORLD
