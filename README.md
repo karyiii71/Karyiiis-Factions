@@ -12,10 +12,10 @@ If a faction member dies in their own territory, the radius shrinks temporarily.
 In wilderness, normal Minecraft rules apply. In other’s territory, any block you break or place (including explosions) will return to its original state after some time. Additionally you can't open containers or hurt mobs.
 
 ## Commands
-/f create <light/bright/dark> <hue>\
+/f create <color>\
 Creates a faction with a specific color
 
-/f color <light/bright/dark> <hue>\
+/f color <color> <hue>\
 Recolors your faction
 
 /f leader <player>\
@@ -34,5 +34,5 @@ Deletes the faction
 Leaves the factions you are currently in
 
 ## Progress
-In case anyone from the server helps with this or wants to see how close to finishing the plugin is.\
+In case anyone from the server helps with this or wants to see how close to finishing the plugin is.
 - Finished Faction object class.
