@@ -36,7 +36,7 @@ Leaves the factions you are currently in
 /kf info\
 Explains every command to the player
 
-/kf listofcolors
+/kf listofcolors\
 Lists every color to the player
 
 ## Progress
