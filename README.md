@@ -45,6 +45,6 @@ Completed:
 - factions.yml (factions data storage)
 - factionsManager (gets and sets data to factions.yml)
 - KFCommand (The command tree for every command in this plugin. Interacts with factionsManager)
-To Do:
+\To Do:
 - Set player name color based on faction color
 - Add Artificial Nether Star and Faction Beacon (custom item and block)
