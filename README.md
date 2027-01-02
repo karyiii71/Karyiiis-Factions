@@ -19,7 +19,7 @@ Creates a faction with a specific color
 Recolors your faction
 
 /kf leader player\
-Makes another player faction leader
+Transfers leadership of your faction
 
 /kf invite player\
 Invites a player to your faction
@@ -34,11 +34,17 @@ Deletes the faction
 Leaves the factions you are currently in
 
 /kf info\
-Explains every command to the player
+Provides a list of every Karyiiis Factions command
 
-/kf listofcolors\
-Lists every color to the player
+/kf colors\
+Provides a list of colors
 
 ## Progress
-In case anyone from the server helps with this or wants to see how close to finishing the plugin is.
-- Finished factions.yml and FactionsManager class.
+In case anyone from the server helps with this or wants to see how close to finishing the plugin is.\
+Completed:
+- factions.yml (factions data storage)
+- factionsManager (gets and sets data to factions.yml)
+- KFCommand (The command tree for every command in this plugin. Interacts with factionsManager)
+To Do:
+- Set player name color based on faction color
+- Add Artificial Nether Star and Faction Beacon (custom item and block)
