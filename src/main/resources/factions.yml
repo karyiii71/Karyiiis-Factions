@@ -1,0 +1,100 @@
+# id, color, and colorName are not supposed to change.
+# DO NOT EDIT THIS MANUALLY.
+
+factions:
+
+  1:
+    id: 1
+    leader: null
+    members: []
+    active: false
+    color: '4'
+    colorName: "maroon"
+
+  2:
+    id: 2
+    leader: null
+    members: []
+    active: false
+    color: 'c'
+    colorName: "red"
+
+  3:
+    id: 3
+    leader: null
+    members: []
+    active: false
+    color: '6'
+    colorName: "orange"
+
+  4:
+    id: 4
+    leader: null
+    members: []
+    active: false
+    color: 'e'
+    colorName: "yellow"
+
+  5:
+    id: 5
+    leader: null
+    members: []
+    active: false
+    color: 'a'
+    colorName: "lime"
+
+  6:
+    id: 6
+    leader: null
+    members: []
+    active: false
+    color: '2'
+    colorName: "green"
+
+  7:
+    id: 7
+    leader: null
+    members: []
+    active: false
+    color: 'b'
+    colorName: "aqua"
+
+  8:
+    id: 8
+    leader: null
+    members: []
+    active: false
+    color: '3'
+    colorName: "teal"
+
+  9:
+    id: 9
+    leader: null
+    members: []
+    active: false
+    color: '9'
+    colorName: "blue"
+
+  10:
+    id: 10
+    leader: null
+    members: []
+    active: false
+    color: '1'
+    colorName: "navy"
+
+  11:
+    id: 11
+    leader: null
+    members: []
+    active: false
+    color: '5'
+    colorName: "purple"
+
+  12:
+    id: 12
+    leader: null
+    members: []
+    active: false
+    color: 'd'
+    colorName: "pink"
